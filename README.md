@@ -42,7 +42,7 @@ I'm **Nazerke, an AI Engineer and open-source contributor to [Soup](https://gith
 
 ## Open-source contributions
 
-**4 accepted contributions to [Soup](https://github.com/MakazhanAlpamys/Soup)**, an open-source LLM training toolkit. Each link opens my merged pull request.
+**8 accepted contributions to [Soup](https://github.com/MakazhanAlpamys/Soup)**, an open-source LLM training toolkit. Each link opens my merged pull request.
 
 | Area | Contribution |
 | :--- | :--- |
