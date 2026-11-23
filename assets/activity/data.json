@@ -1,47 +1,12 @@
 {
   "username": "nazek52",
-  "asOf": "2026-11-16",
-  "start": "2026-05-17",
-  "end": "2026-11-14",
+  "asOf": "2026-11-23",
+  "start": "2026-05-24",
+  "end": "2026-11-21",
   "scope": "Publicly visible GitHub profile calendar; 26 complete Sunday–Saturday weeks; current partial week excluded.",
-  "total": 229,
-  "activeDays": 30,
+  "total": 234,
+  "activeDays": 35,
   "days": [
-    {
-      "date": "2026-05-17",
-      "count": 40,
-      "level": 4
-    },
-    {
-      "date": "2026-05-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-05-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-05-20",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-05-21",
-      "count": 6,
-      "level": 2
-    },
-    {
-      "date": "2026-05-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-05-23",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2026-05-24",
       "count": 0,
@@ -770,7 +735,7 @@
     {
       "date": "2026-10-16",
       "count": 16,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-10-17",
@@ -916,6 +881,41 @@
       "date": "2026-11-14",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-11-15",
+      "count": 8,
+      "level": 2
+    },
+    {
+      "date": "2026-11-16",
+      "count": 8,
+      "level": 2
+    },
+    {
+      "date": "2026-11-17",
+      "count": 5,
+      "level": 1
+    },
+    {
+      "date": "2026-11-18",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-11-19",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-11-20",
+      "count": 22,
+      "level": 4
+    },
+    {
+      "date": "2026-11-21",
+      "count": 4,
+      "level": 1
     }
   ]
 }
