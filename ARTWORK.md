@@ -11,7 +11,7 @@ Original profile direction for **Rymbek Nazerke — AI Engineer**: a lavender ni
 - `assets/activity/*`: animated and static contribution calendars in both themes and sizes; the dated JSON snapshot contains the underlying values.
 - `assets/projects/*`: original vector project cards in dark/light and desktop/mobile variants. Their diagrams illustrate concepts, not benchmark measurements.
 - `assets/links/*`: repository-local contact and achievement navigation buttons. The Achievements button links to GitHub's actual awards; it is not an award itself.
-- `assets/contributions.json`: a dated record of four selected, publicly merged upstream PRs, verified against GitHub's PR API. It is not an automatically updated total of all contributions.
+- `assets/contributions.json`: a dated record of selected, publicly merged upstream PRs in CrewAI and Soup, verified against GitHub's PR API. It is not an automatically updated total of all contributions.
 
 All illustration and SVG layouts were prepared for this profile. No artwork, contacts, projects, or identity details were copied from another profile. These are decorative animations, not live training or model-performance displays.
 

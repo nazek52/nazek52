@@ -6,7 +6,7 @@
 </p>
 
 <h1 align="center">Rymbek Nazerke</h1>
-<p align="center"><strong>AI Engineer · Open-source contributor to <a href="https://github.com/MakazhanAlpamys/Soup">Soup</a></strong></p>
+<p align="center"><strong>AI Engineer · Open-source contributor to <a href="https://github.com/crewAIInc/crewAI">CrewAI</a> and <a href="https://github.com/MakazhanAlpamys/Soup">Soup</a></strong></p>
 
 <p align="center">
   <picture>
@@ -32,7 +32,7 @@
   <a href="#activity">Activity</a>
 </p>
 
-I'm **Nazerke, an AI Engineer and open-source contributor to [Soup](https://github.com/MakazhanAlpamys/Soup)**. I work on LLM fine-tuning, model evaluation, and ML systems, with a focus on reproducible experiments and inspectable results. Based in **Astana, Kazakhstan**, studying **Software Engineering at Astana IT University**.
+I'm **Nazerke, an AI Engineer and open-source contributor to [CrewAI](https://github.com/crewAIInc/crewAI) and [Soup](https://github.com/MakazhanAlpamys/Soup)**. I work on LLM fine-tuning, model evaluation, and ML systems, with a focus on reproducible experiments and inspectable results. Based in **Astana, Kazakhstan**, studying **Software Engineering at Astana IT University**.
 
 ## Recognition
 
@@ -42,7 +42,9 @@ I'm **Nazerke, an AI Engineer and open-source contributor to [Soup](https://gith
 
 ## Open-source contributions
 
-**8 accepted contributions to [Soup](https://github.com/MakazhanAlpamys/Soup)**, an open-source LLM training toolkit. Each link opens my merged pull request.
+**[CrewAI](https://github.com/crewAIInc/crewAI)** — fixed aspect-ratio resizing for narrow images in `crewai-files`, preventing zero-sized dimensions and oversized images from passing through after a resize failure. [Merged PR #9605 ↗](https://github.com/crewAIInc/crewAI/pull/9605) · 23 November 2026 · 73 focused tests passed.
+
+**8 accepted contributions to [Soup](https://github.com/MakazhanAlpamys/Soup)**, an open-source LLM training toolkit. Selected merged pull requests:
 
 | Area | Contribution |
 | :--- | :--- |
@@ -51,7 +53,7 @@ I'm **Nazerke, an AI Engineer and open-source contributor to [Soup](https://gith
 | Model recipes | [Qwen3.5-122B-A10B text MoE GRPO starting configuration ↗](https://github.com/MakazhanAlpamys/Soup/pull/2660) |
 | Training correctness | [Preserve fitting preference prompts in MLX DPO, ORPO and SimPO ↗](https://github.com/MakazhanAlpamys/Soup/pull/2659) |
 
-<sub>Verified merged on 15 November 2026. AI-assisted contributions; test scope and hardware limitations are documented in each PR.</sub>
+<sub>Linked CrewAI and Soup PRs verified merged on 23 November 2026. AI-assisted contributions; test scope and hardware limitations are documented in each PR.</sub>
 
 I also contributed two merged frontend changes to a team project, [hackathon-data-challenge](https://github.com/DenKish2005/hackathon-data-challenge): [Sana CQA dashboard, criteria and appeals](https://github.com/DenKish2005/hackathon-data-challenge/pull/1), and a [Freedom desktop workspace](https://github.com/DenKish2005/hackathon-data-challenge/pull/3).
 
@@ -168,7 +170,7 @@ I also contributed two merged frontend changes to a team project, [hackathon-dat
 <details>
 <summary>По-русски</summary>
 
-Я Назерке, **ИИ-инженер и open-source контрибьютор Soup**. Четыре моих изменения приняты в основной проект. Учусь на Software Engineering в Astana IT University и работаю над дообучением языковых моделей, оценкой их качества и ML-системами. Мой проект **TuneProof отобран для включения в XERJ Corpus Hub**.
+Я Назерке, **ИИ-инженер и open-source контрибьютор CrewAI и Soup**. В CrewAI принято моё [исправление обработки узких изображений](https://github.com/crewAIInc/crewAI/pull/9605), в Soup — восемь моих изменений. Учусь на Software Engineering в Astana IT University и работаю над дообучением языковых моделей, оценкой их качества и ML-системами. Мой проект **TuneProof отобран для включения в XERJ Corpus Hub**.
 
 В моих проектах — эксперименты с LoRA, Triton-ядра, мониторинг моделей и приложения с ИИ. Особое внимание уделяю воспроизводимости, корректности вычислений и проверяемым результатам.
 

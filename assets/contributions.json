@@ -1,7 +1,16 @@
 {
-  "verifiedOn": "2026-11-15",
+  "verifiedOn": "2026-11-23",
   "scope": "Selected public upstream contributions; not a total count of all contributions.",
   "pullRequests": [
+    {
+      "repository": "crewAIInc/crewAI",
+      "number": 9605,
+      "title": "fix(files): preserve narrow dimensions when resizing images",
+      "url": "https://github.com/crewAIInc/crewAI/pull/9605",
+      "author": "nazek52",
+      "merged": true,
+      "mergedAt": "2026-11-23T05:46:48Z"
+    },
     {
       "repository": "MakazhanAlpamys/Soup",
       "number": 2707,
